@@ -1,4 +1,4 @@
-# <img src="android.webp" width="80" height="76" align="absmiddle" alt="ADBspector Icon"> ADBspector
+# <img src="adbspector.webp" width="80" height="76" align="absmiddle" alt="ADBspector Icon"> ADBspector
 [![Download Latest Release](https://img.shields.io/github/v/release/Brav0S1X/adbspector?color=2ea44f&label=Download%20spector.exe&style=for-the-badge&logo=windows)](https://github.com/Brav0S1X/adbspector/releases/latest)
 > ⚡ **Quick Download:** Grab the pre-compiled standalone binary [`spector.exe`](https://github.com/Brav0S1X/adbspector/releases/latest) directly from GitHub Releases (No .NET SDK required).
 
