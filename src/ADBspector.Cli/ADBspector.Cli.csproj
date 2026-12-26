@@ -1,0 +1,73 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <CETCompat>false</CETCompat>
+
+    <!-- تنظیمات خروجی نهایی و کوچک‌سازی (Minification & Size Reduction) -->
+    <AssemblyName>spector</AssemblyName>
+    <RootNamespace>ADBspector.Cli</RootNamespace>
+    
+    <!-- تنظیمات تک‌فایل و بهینه‌سازی حجم -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishTrimmed>false</PublishTrimmed> <!-- روی false بماند تا متدهای JSON و ریفلکشن پروژه Core دگرگون نشوند -->
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+
+    <!-- حذف کامل اطلاعات دیباگ برای کوچکی فایل و سختی مهندسی معکوس اولیه -->
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <StripSymbols>true</StripSymbols>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EventSourceSupport>false</EventSourceSupport>
+
+    <!-- اطلاعات شرکت، محصول و نسخه با نام mrkia.ir -->
+    <AssemblyTitle>ADBspector Enterprise</AssemblyTitle>
+    <Company>mrkia.ir</Company>
+    <Product>ADBspector Enterprise Security Scanner</Product>
+    <Description>Android Mobile Anti-Badware and Risk Review Tool</Description>
+    <Copyright>Copyright © 2026 mrkia.ir</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+
+    <!-- اتصال آیکون دلخواه -->
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!-- ارجاع حیاتی به پروژه Core برای رفع خطای فضای نام و کلاس‌ها -->
+  <ItemGroup>
+    <ProjectReference Include="..\ADBspector.Core\ADBspector.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\ioc.json">
+      <LogicalName>ADBspector.Cli.ioc.json</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\allowlist.json">
+      <LogicalName>ADBspector.Cli.allowlist.json</LogicalName>
+    </EmbeddedResource>
+  <!-- ضمیمه کردن فایل‌های ابزار ADB به عنوان منابع داخلی (Embedded Resources) -->
+    <EmbeddedResource Include="..\tools\adb.exe">
+      <LogicalName>ADBspector.Cli.tools.adb.exe</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\tools\AdbWinApi.dll">
+      <LogicalName>ADBspector.Cli.tools.AdbWinApi.dll</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\tools\AdbWinUsbApi.dll">
+      <LogicalName>ADBspector.Cli.tools.AdbWinUsbApi.dll</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Obfuscar" Version="2.2.50">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
