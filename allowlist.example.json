@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "packageName": "android.autoinstalls.config.samsung",
+      "certificateSha256": "D99461FE4B133BD567CA0F3A417E968DF9702EEF9F2144D39DBF1220413F5718",
+      "publisher": "",
+      "verificationSource": "",
+      "note": "auto-extracted; identity=VerifiedSystemImage"
+    },
+    {
+      "packageName": "app.biubiuvpn.biubiuvpn",
+      "certificateSha256": "E68B6FCC4FD6DB65321BF57436E9D743C0EE25D243E4F7B1CB77F0B304B212A2",
+      "publisher": "",
+      "verificationSource": "",
+      "note": "auto-extracted; identity=SignerObservedNotAttributed"
+    },
+    {
+      "packageName": "app.gapgpt.twa",
+      "certificateSha256": "FC31F76407BA54E62211ADACCF60E2BA8085FEE0B8622EE2E1C33FA002D948C3",
+      "publisher": "",
+      "verificationSource": "",
+      "note": "auto-extracted; identity=SignerObservedNotAttributed"
+    }
+  ]
+}

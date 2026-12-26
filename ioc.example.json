@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sha256Indicators": [
+    {
+      "sha256": "fffd45f5d361683584d9a0aca107d64017e7673c1db64f9f215d1be13ab8f400",
+      "threatName": "Malware.Generic.HashFeed",
+      "source": "Malicious-Hash-Aggregator",
+      "note": "Aggregated malicious file hash (multi-feed)"
+    },
+    {
+      "sha256": "fffa988426ff3c813effd541c226f5168c0bc6e4045d5adc10d4855ca475c456",
+      "threatName": "Malware.Generic.HashFeed",
+      "source": "Malicious-Hash-Aggregator",
+      "note": "Aggregated malicious file hash (multi-feed)"
+    }
+  ],
+  "packageIndicators": [
+    {
+      "packageName": "com.banker.anatsa",
+      "threatName": "Android.Banker.Anatsa",
+      "source": "Dejban-Intel",
+      "note": "Known TeaBot banking dropper"
+    },
+    {
+      "packageName": "com.device.update.service",
+      "threatName": "Android.Trojan.Dropper",
+      "source": "Dejban-Intel",
+      "note": "Fake Google play system service"
+    }
+  ]
+}
