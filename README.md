@@ -5,6 +5,8 @@
 
 ADBspector is a Windows command-line tool for read-only Android package inventory and offline static APK analysis. It helps security reviewers triage installed apps on an authorized device without modifying the device or uploading files.
 
+<img src="https://github.com/user-attachments/assets/ef8274b6-e36a-4d16-aeaf-10b9fdfeed91" width="100%" alt="spector-screenshot" />
+
 ## What ADBspector does
 
 - Lists packages from connected, authorized Android devices through ADB.
